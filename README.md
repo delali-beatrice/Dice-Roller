@@ -5,12 +5,12 @@ A fun and interactive dice rolling game built with vanilla HTML, CSS and JavaScr
 ---
 
 ## 🌐 Live Demo
-> Coming soon
+> (https://delali-beatrice.github.io/Dice-Roller/)
 
 ---
 
 ## 📸 Preview
-> Add a screenshot of your project here after pushing to GitHub
+> ![Dice Roller Screenshot](screenshot.PNG)
 
 ---
 
@@ -48,7 +48,7 @@ dice-roller/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/dice-roller.git
+git clone https://github.com/delali-beatrice/dice-roller.git
 ```
 
 2. Open `index.html` in your browser — no installation needed!
