@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Dice Roller</h1>
+
+        <!-- The two dice displayed side by side -->
+        <div id="dice-container">
+            <div class="dice-box">
+                <p>Player 1</p>
+                <div id="dice1">⚀</div>
+            </div>
+
+            <div class="dice-box">
+                <p>Player 2</p>
+                <div id="dice2">⚀</div>
+            </div>
+        </div>
+
+        <!-- Button to trigger the roll -->
+        <button id="rollButton" onclick="rollDice()">Roll Dice 🎲</button>
+
+        <!-- Winner announcement shows here -->
+        <div id="result"></div>
+
+        <!-- Score tracker -->
+        <div id="scores">
+            <p>Player 1 Scored: <span id="score1">0</span></p>
+            <p>Player 2 Scored: <span id="score2">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
